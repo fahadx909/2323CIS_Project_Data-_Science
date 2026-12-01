@@ -22,3 +22,11 @@ This project analyzes student performance data to understand the factors affecti
 - Data cleaning and handling of data types.
 - Extracting patterns using Regular Expressions (Regex).
 - Three visualizations: Distribution of grades, Study Time vs. Grade, and Average Grade by Gender.
+### Contribution Statement
+| Team Member | Main Contribution |
+|-------------|-------------------|
+| Fahad Al-Ahmari | Project lead, Data Cleaning, and Coding. |
+| Ali Asiri | Data Understanding and Analysis. |
+| Yazan Al-Shahrani | Data Visualization and Charts. |
+| Fahad Al-Otaibi | Report writing and Documentation. |
+| Salman Asiri | GitHub publishing and Presentation. |
